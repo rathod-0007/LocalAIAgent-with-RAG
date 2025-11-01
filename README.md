@@ -102,4 +102,4 @@ Feel free to use, modify, and distribute it with attribution.
 
 ## 👤 Author
 **Rathod Pavan Kumar Naik**  
-[GitHub](https://github.com/rathod-0007) | [LinkedIn](https://www.linkedin.com/in/rathod-pavan)
+[GitHub](https://github.com/rathod-0007) | [LinkedIn](https://www.linkedin.com/in/rathod-pavan-kumar/)
